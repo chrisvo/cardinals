@@ -2,6 +2,13 @@
 
 This file tracks changes to the Catholic Cardinals data over time.
 
+## Changes detected on 2026-12-23
+
+### Modified Cardinals (2)
+- **Odilo Scherer**
+  - Office: `Archbishop of São Paulo` → `Archbishop emeritus of São Paulo`
+- **Sérgio da Rocha**
+  - Office: `Archbishop of São Salvador da Bahia` → `Archbishop-elect of São Paulo`
 ## Changes detected on 2026-11-12
 
 ### Modified Cardinals (1)

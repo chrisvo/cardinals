@@ -208,7 +208,7 @@ Total: **239 cardinals**
 | 136 | John Ribat MSC | Papua New Guinea | 9 February 1957 | Archbishop of Port Moresby |
 | 137 | Joseph W. Tobin CSsR | United States | 3 May 1952 | Archbishop of Newark |
 | 138 | Jean Zerbo* | Mali | 27 December 1943 | Archbishop emeritus of Bamako |
-| 139 | Juan José Omella* | Spain | 21 April 1946 | Archbishop of Barcelona |
+| 139 | Juan José Omella* | Spain | 21 April 1946 | Archbishop emeritus of Barcelona |
 | 140 | Anders Arborelius OCD | Sweden | 24 September 1949 | Bishop of Stockholm |
 | 141 | Louis-Marie Ling Mangkhanekhoun IVD* | Laos | 8 April 1944 | Apostolic Vicar emeritus of Vientiane |
 | 142 | Gregorio Rosa Chávez* | El Salvador | 3 September 1942 | Auxiliary Bishop emeritus of San Salvador |
