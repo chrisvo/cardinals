@@ -134,7 +134,7 @@ Total: **239 cardinals**
 | 62 | Oswald Gracias* | India | 24 December 1944 | Archbishop emeritus of Bombay |
 | 63 | Francisco Robles Ortega | Mexico | 2 March 1949 | Archbishop of Guadalajara |
 | 64 | Daniel DiNardo | United States | 23 May 1949 | Archbishop emeritus of Galveston–Houston |
-| 65 | Odilo Scherer | Brazil | 21 September 1949 | Archbishop of São Paulo |
+| 65 | Odilo Scherer | Brazil | 21 September 1949 | Archbishop emeritus of São Paulo |
 | 66 | John Njue* | Kenya | 1 January 1946[h] | Archbishop emeritus of Nairobi |
 | 67 | Robert Sarah* | Guinea | 15 June 1945 | Prefect emeritus of the Congregation for Divine Worship and the Discipline of th |
 | 68 | Francesco Monterisi* | Italy | 28 May 1934 | Archpriest emeritus of the Papal Basilica of Saint Paul Outside the Walls |
@@ -198,7 +198,7 @@ Total: **239 cardinals**
 | 126 | Luis Héctor Villalba* | Argentina | 11 October 1934 | Archbishop emeritus of Tucumán |
 | 127 | Dieudonné Nzapalainga CSSp | Central African Republic | 14 March 1967 | Archbishop of Bangui |
 | 128 | Carlos Osoro Sierra* | Spain | 16 May 1945 | Archbishop emeritus of Madrid |
-| 129 | Sérgio da Rocha | Brazil | 21 October 1959 | Archbishop of São Salvador da Bahia |
+| 129 | Sérgio da Rocha | Brazil | 21 October 1959 | Archbishop-elect of São Paulo |
 | 130 | Blase J. Cupich | United States | 19 March 1949 | Archbishop of Chicago |
 | 131 | Patrick D'Rozario CSC* | Bangladesh | 1 October 1943 | Archbishop emeritus of Dhaka |
 | 132 | Baltazar Enrique Porras Cardozo* | Venezuela | 10 October 1944 | Archbishop emeritus of Caracas |

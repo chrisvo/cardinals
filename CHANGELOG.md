@@ -2,6 +2,487 @@
 
 This file tracks changes to the Catholic Cardinals data over time.
 
+## Changes detected on 2026-12-26
+
+### Modified Cardinals (239)
+- **Luis Antonio Tagle**
+  - Coat of arms: `N/A` → ``
+- **Leonardo Sandri**
+  - Coat of arms: `N/A` → ``
+- **Giovanni Battista Re**
+  - Coat of arms: `N/A` → ``
+- **Francis Arinze**
+  - Coat of arms: `N/A` → ``
+- **Tarcisio Bertone SDB**
+  - Coat of arms: `N/A` → ``
+- **José Saraiva Martins CMF**
+  - Coat of arms: `N/A` → ``
+- **Pietro Parolin**
+  - Coat of arms: `N/A` → ``
+- **Marc Ouellet PSS**
+  - Coat of arms: `N/A` → ``
+- **Fernando Filoni**
+  - Coat of arms: `N/A` → ``
+- **Beniamino Stella**
+  - Coat of arms: `N/A` → ``
+- **Bechara Boutros al-Rahi OMM**
+  - Coat of arms: `N/A` → ``
+- **Louis Raphaël I Sako**
+  - Coat of arms: `N/A` → ``
+- **Michael Michai Kitbunchu**
+  - Coat of arms: `N/A` → ``
+- **Paul Poupard**
+  - Coat of arms: `N/A` → ``
+- **Friedrich Wetter**
+  - Coat of arms: `N/A` → ``
+- **Nicolás de Jesús López Rodríguez**
+  - Coat of arms: `N/A` → ``
+- **Roger Mahony**
+  - Coat of arms: `N/A` → ``
+- **Julius Darmaatmadja SJ**
+  - Coat of arms: `N/A` → ``
+- **Emmanuel Wamala**
+  - Coat of arms: `N/A` → ``
+- **Adam Maida**
+  - Coat of arms: `N/A` → ``
+- **Vinko Puljić**
+  - Coat of arms: `N/A` → ``
+- **Juan Sandoval Íñiguez**
+  - Coat of arms: `N/A` → ``
+- **James Stafford**
+  - Coat of arms: `N/A` → ``
+- **Salvatore De Giorgi**
+  - Coat of arms: `N/A` → ``
+- **Antonio María Rouco Varela**
+  - Coat of arms: `N/A` → ``
+- **Christoph Schönborn OP**
+  - Coat of arms: `N/A` → ``
+- **Norberto Rivera Carrera**
+  - Coat of arms: `N/A` → ``
+- **Jānis Pujats**
+  - Coat of arms: `N/A` → ``
+- **Crescenzio Sepe**
+  - Coat of arms: `N/A` → ``
+- **Walter Kasper**
+  - Coat of arms: `N/A` → ``
+- **Audrys Bačkis**
+  - Coat of arms: `N/A` → ``
+- **Francisco Javier Errázuriz Ossa ISch**
+  - Coat of arms: `N/A` → ``
+- **Wilfrid Napier OFM**
+  - Coat of arms: `N/A` → ``
+- **Óscar Rodríguez Maradiaga SDB**
+  - Coat of arms: `N/A` → ``
+- **Juan Luis Cipriani Thorne**
+  - Coat of arms: `N/A` → ``
+- **Julián Herranz Casado**
+  - Coat of arms: `N/A` → ``
+- **Angelo Scola**
+  - Coat of arms: `N/A` → ``
+- **Anthony Olubunmi Okogie**
+  - Coat of arms: `N/A` → ``
+- **Gabriel Zubeir Wako**
+  - Coat of arms: `N/A` → ``
+- **Justin Rigali**
+  - Coat of arms: `N/A` → ``
+- **Ennio Antonelli**
+  - Coat of arms: `N/A` → ``
+- **Peter Turkson**
+  - Coat of arms: `N/A` → ``
+- **Josip Bozanić**
+  - Coat of arms: `N/A` → ``
+- **Philippe Barbarin**
+  - Coat of arms: `N/A` → ``
+- **Péter Erdő**
+  - Coat of arms: `N/A` → ``
+- **Franc Rodé CM**
+  - Coat of arms: `N/A` → ``
+- **Agostino Vallini**
+  - Coat of arms: `N/A` → ``
+- **Gaudencio Borbon Rosales**
+  - Coat of arms: `N/A` → ``
+- **Jean-Pierre Ricard**
+  - Coat of arms: `N/A` → ``
+- **Antonio Cañizares Llovera**
+  - Coat of arms: `N/A` → ``
+- **Seán Patrick O'Malley OFMCap**
+  - Coat of arms: `N/A` → ``
+- **Stanisław Dziwisz**
+  - Coat of arms: `N/A` → ``
+- **Joseph Zen Ze-kiun SDB**
+  - Coat of arms: `N/A` → ``
+- **Giovanni Lajolo**
+  - Coat of arms: `N/A` → ``
+- **Angelo Comastri**
+  - Coat of arms: `N/A` → ``
+- **Stanisław Ryłko**
+  - Coat of arms: `N/A` → ``
+- **Raffaele Farina SDB**
+  - Coat of arms: `N/A` → ``
+- **Seán Brady**
+  - Coat of arms: `N/A` → ``
+- **Lluís Martínez i Sistach**
+  - Coat of arms: `N/A` → ``
+- **Angelo Bagnasco**
+  - Coat of arms: `N/A` → ``
+- **Théodore-Adrien Sarr**
+  - Coat of arms: `N/A` → ``
+- **Oswald Gracias**
+  - Coat of arms: `N/A` → ``
+- **Francisco Robles Ortega**
+  - Coat of arms: `N/A` → ``
+- **Daniel DiNardo**
+  - Coat of arms: `N/A` → ``
+- **Odilo Scherer**
+  - Coat of arms: `N/A` → ``
+- **John Njue**
+  - Coat of arms: `N/A` → ``
+- **Robert Sarah**
+  - Coat of arms: `N/A` → ``
+- **Francesco Monterisi**
+  - Coat of arms: `N/A` → ``
+- **Raymond Leo Burke**
+  - Coat of arms: `N/A` → ``
+- **Kurt Koch**
+  - Coat of arms: `N/A` → ``
+- **Mauro Piacenza**
+  - Coat of arms: `N/A` → ``
+- **Gianfranco Ravasi**
+  - Coat of arms: `N/A` → ``
+- **Donald Wuerl**
+  - Coat of arms: `N/A` → ``
+- **Raymundo Damasceno Assis**
+  - Coat of arms: `N/A` → ``
+- **Kazimierz Nycz**
+  - Coat of arms: `N/A` → ``
+- **Malcolm Ranjith**
+  - Coat of arms: `N/A` → ``
+- **Reinhard Marx**
+  - Coat of arms: `N/A` → ``
+- **Walter Brandmüller**
+  - Coat of arms: `N/A` → ``
+- **Manuel Monteiro de Castro**
+  - Coat of arms: `N/A` → ``
+- **Santos Abril y Castelló**
+  - Coat of arms: `N/A` → ``
+- **Antonio Maria Vegliò**
+  - Coat of arms: `N/A` → ``
+- **Giuseppe Bertello**
+  - Coat of arms: `N/A` → ``
+- **Francesco Coccopalmerio**
+  - Coat of arms: `N/A` → ``
+- **João Braz de Aviz**
+  - Coat of arms: `N/A` → ``
+- **Edwin Frederick O'Brien**
+  - Coat of arms: `N/A` → ``
+- **Domenico Calcagno**
+  - Coat of arms: `N/A` → ``
+- **Giuseppe Versaldi**
+  - Coat of arms: `N/A` → ``
+- **George Alencherry**
+  - Coat of arms: `N/A` → ``
+- **Thomas Collins**
+  - Coat of arms: `N/A` → ``
+- **Wim Eijk**
+  - Coat of arms: `N/A` → ``
+- **Giuseppe Betori**
+  - Coat of arms: `N/A` → ``
+- **Timothy M. Dolan**
+  - Coat of arms: `N/A` → ``
+- **Rainer Woelki**
+  - Coat of arms: `N/A` → ``
+- **John Tong Hon**
+  - Coat of arms: `N/A` → ``
+- **James Michael Harvey**
+  - Coat of arms: `N/A` → ``
+- **Baselios Cleemis**
+  - Coat of arms: `N/A` → ``
+- **John Onaiyekan**
+  - Coat of arms: `N/A` → ``
+- **Rubén Salazar Gómez**
+  - Coat of arms: `N/A` → ``
+- **Lorenzo Baldisseri**
+  - Coat of arms: `N/A` → ``
+- **Gerhard Ludwig Müller**
+  - Coat of arms: `N/A` → ``
+- **Vincent Nichols**
+  - Coat of arms: `N/A` → ``
+- **Leopoldo Brenes**
+  - Coat of arms: `N/A` → ``
+- **Gérald Lacroix ISPX**
+  - Coat of arms: `N/A` → ``
+- **Jean-Pierre Kutwa**
+  - Coat of arms: `N/A` → ``
+- **Orani João Tempesta OCist**
+  - Coat of arms: `N/A` → ``
+- **Gualtiero Bassetti**
+  - Coat of arms: `N/A` → ``
+- **Mario Aurelio Poli**
+  - Coat of arms: `N/A` → ``
+- **Andrew Yeom Soo-jung**
+  - Coat of arms: `N/A` → ``
+- **Ricardo Ezzati SDB**
+  - Coat of arms: `N/A` → ``
+- **Philippe Ouédraogo**
+  - Coat of arms: `N/A` → ``
+- **Orlando Quevedo OMI**
+  - Coat of arms: `N/A` → ``
+- **Chibly Langlois**
+  - Coat of arms: `N/A` → ``
+- **Manuel Clemente**
+  - Coat of arms: `N/A` → ``
+- **Berhaneyesus Demerew Souraphiel CM**
+  - Coat of arms: `N/A` → ``
+- **John Dew**
+  - Coat of arms: `N/A` → ``
+- **Pierre Nguyễn Văn Nhơn**
+  - Coat of arms: `N/A` → ``
+- **Alberto Suárez Inda**
+  - Coat of arms: `N/A` → ``
+- **Charles Maung Bo SDB**
+  - Coat of arms: `N/A` → ``
+- **Kriengsak Kovitvanit**
+  - Coat of arms: `N/A` → ``
+- **Francesco Montenegro**
+  - Coat of arms: `N/A` → ``
+- **Daniel Sturla SDB**
+  - Coat of arms: `N/A` → ``
+- **Ricardo Blázquez**
+  - Coat of arms: `N/A` → ``
+- **José Luis Lacunza Maestrojuán OAR**
+  - Coat of arms: `N/A` → ``
+- **Arlindo Gomes Furtado**
+  - Coat of arms: `N/A` → ``
+- **Soane Patita Paini Mafi**
+  - Coat of arms: `N/A` → ``
+- **Luis Héctor Villalba**
+  - Coat of arms: `N/A` → ``
+- **Dieudonné Nzapalainga CSSp**
+  - Coat of arms: `N/A` → ``
+- **Carlos Osoro Sierra**
+  - Coat of arms: `N/A` → ``
+- **Sérgio da Rocha**
+  - Coat of arms: `N/A` → ``
+- **Blase J. Cupich**
+  - Coat of arms: `N/A` → ``
+- **Patrick D'Rozario CSC**
+  - Coat of arms: `N/A` → ``
+- **Baltazar Enrique Porras Cardozo**
+  - Coat of arms: `N/A` → ``
+- **Jozef De Kesel**
+  - Coat of arms: `N/A` → ``
+- **Maurice Piat CSSp**
+  - Coat of arms: `N/A` → ``
+- **Carlos Aguiar Retes**
+  - Coat of arms: `N/A` → ``
+- **John Ribat MSC**
+  - Coat of arms: `N/A` → ``
+- **Joseph W. Tobin CSsR**
+  - Coat of arms: `N/A` → ``
+- **Jean Zerbo**
+  - Coat of arms: `N/A` → ``
+- **Juan José Omella**
+  - Coat of arms: `N/A` → ``
+- **Anders Arborelius OCD**
+  - Coat of arms: `N/A` → ``
+- **Louis-Marie Ling Mangkhanekhoun IVD**
+  - Coat of arms: `N/A` → ``
+- **Gregorio Rosa Chávez**
+  - Coat of arms: `N/A` → ``
+- **Angelo De Donatis**
+  - Coat of arms: `N/A` → ``
+- **Joseph Coutts**
+  - Coat of arms: `N/A` → ``
+- **António Marto**
+  - Coat of arms: `N/A` → ``
+- **Pedro Barreto SJ**
+  - Coat of arms: `N/A` → ``
+- **Désiré Tsarahazana**
+  - Coat of arms: `N/A` → ``
+- **Giuseppe Petrocchi**
+  - Coat of arms: `N/A` → ``
+- **Thomas Aquino Manyo Maeda**
+  - Coat of arms: `N/A` → ``
+- **Toribio Ticona Porco**
+  - Coat of arms: `N/A` → ``
+- **Ignatius Suharyo Hardjoatmodjo**
+  - Coat of arms: `N/A` → ``
+- **Juan García Rodríguez**
+  - Coat of arms: `N/A` → ``
+- **Fridolin Ambongo Besungu OFMCap**
+  - Coat of arms: `N/A` → ``
+- **Jean-Claude Hollerich SJ**
+  - Coat of arms: `N/A` → ``
+- **Álvaro Leonel Ramazzini Imeri**
+  - Coat of arms: `N/A` → ``
+- **Matteo Zuppi**
+  - Coat of arms: `N/A` → ``
+- **Cristóbal López Romero SDB**
+  - Coat of arms: `N/A` → ``
+- **Sigitas Tamkevičius SJ**
+  - Coat of arms: `N/A` → ``
+- **Antoine Kambanda**
+  - Coat of arms: `N/A` → ``
+- **Wilton Daniel Gregory**
+  - Coat of arms: `N/A` → ``
+- **Jose Advincula OP**
+  - Coat of arms: `N/A` → ``
+- **Celestino Aós Braco OFMCap**
+  - Coat of arms: `N/A` → ``
+- **Augusto Paolo Lojudice**
+  - Coat of arms: `N/A` → ``
+- **Felipe Arizmendi Esquivel**
+  - Coat of arms: `N/A` → ``
+- **Jean-Marc Aveline**
+  - Coat of arms: `N/A` → ``
+- **Peter Okpaleke**
+  - Coat of arms: `N/A` → ``
+- **Leonardo Ulrich Steiner OFM**
+  - Coat of arms: `N/A` → ``
+- **Filipe Neri Ferrão**
+  - Coat of arms: `N/A` → ``
+- **Robert W. McElroy**
+  - Coat of arms: `N/A` → ``
+- **Virgílio do Carmo da Silva SDB**
+  - Coat of arms: `N/A` → ``
+- **Oscar Cantoni**
+  - Coat of arms: `N/A` → ``
+- **Anthony Poola**
+  - Coat of arms: `N/A` → ``
+- **Paulo Cezar Costa**
+  - Coat of arms: `N/A` → ``
+- **William Goh**
+  - Coat of arms: `N/A` → ``
+- **Adalberto Martínez Flores**
+  - Coat of arms: `N/A` → ``
+- **Giorgio Marengo IMC**
+  - Coat of arms: `N/A` → ``
+- **Jorge Enrique Jiménez Carvajal CJM**
+  - Coat of arms: `N/A` → ``
+- **Arrigo Miglio**
+  - Coat of arms: `N/A` → ``
+- **Pierbattista Pizzaballa OFM**
+  - Coat of arms: `N/A` → ``
+- **Stephen Brislin**
+  - Coat of arms: `N/A` → ``
+- **Ángel Sixto Rossi SJ**
+  - Coat of arms: `N/A` → ``
+- **Luis José Rueda Aparicio**
+  - Coat of arms: `N/A` → ``
+- **Grzegorz Ryś**
+  - Coat of arms: `N/A` → ``
+- **Stephen Ameyu Martin Mulla**
+  - Coat of arms: `N/A` → ``
+- **José Cobo Cano**
+  - Coat of arms: `N/A` → ``
+- **Protase Rugambwa**
+  - Coat of arms: `N/A` → ``
+- **Sebastian Francis**
+  - Coat of arms: `N/A` → ``
+- **Stephen Chow Sau-yan SJ**
+  - Coat of arms: `N/A` → ``
+- **François-Xavier Bustillo OFMConv**
+  - Coat of arms: `N/A` → ``
+- **Américo Aguiar**
+  - Coat of arms: `N/A` → ``
+- **Diego Rafael Padrón Sánchez**
+  - Coat of arms: `N/A` → ``
+- **Carlos Castillo Mattasoglio**
+  - Coat of arms: `N/A` → ``
+- **Vicente Bokalic Iglic CM**
+  - Coat of arms: `N/A` → ``
+- **Luis Cabrera Herrera OFM**
+  - Coat of arms: `N/A` → ``
+- **Fernando Chomalí**
+  - Coat of arms: `N/A` → ``
+- **Tarcisio Isao Kikuchi SVD**
+  - Coat of arms: `N/A` → ``
+- **Pablo Virgilio David**
+  - Coat of arms: `N/A` → ``
+- **Ladislav Nemet SVD**
+  - Coat of arms: `N/A` → ``
+- **Jaime Spengler OFM**
+  - Coat of arms: `N/A` → ``
+- **Ignace Bessi Dogbo**
+  - Coat of arms: `N/A` → ``
+- **Jean-Paul Vesco OP**
+  - Coat of arms: `N/A` → ``
+- **Dominique Mathieu OFMConv**
+  - Coat of arms: `N/A` → ``
+- **Roberto Repole**
+  - Coat of arms: `N/A` → ``
+- **Baldassare Reina**
+  - Coat of arms: `N/A` → ``
+- **Frank Leo**
+  - Coat of arms: `N/A` → ``
+- **Mykola Bychok CSsR**
+  - Coat of arms: `N/A` → ``
+- **Domenico Battaglia**
+  - Coat of arms: `N/A` → ``
+- **Dominique Mamberti**
+  - Coat of arms: `N/A` → ``
+- **Mario Zenari**
+  - Coat of arms: `N/A` → ``
+- **Kevin Farrell**
+  - Coat of arms: `N/A` → ``
+- **Ernest Simoni**
+  - Coat of arms: `N/A` → ``
+- **Luis Ladaria Ferrer SJ**
+  - Coat of arms: `N/A` → ``
+- **Giovanni Angelo Becciu[w]**
+  - Coat of arms: `N/A` → ``
+- **Konrad Krajewski**
+  - Coat of arms: `N/A` → ``
+- **Aquilino Bocos Merino CMF**
+  - Coat of arms: `N/A` → ``
+- **José Tolentino de Mendonça**
+  - Coat of arms: `N/A` → ``
+- **Michael Czerny SJ**
+  - Coat of arms: `N/A` → ``
+- **Michael Fitzgerald MAfr**
+  - Coat of arms: `N/A` → ``
+- **Mario Grech**
+  - Coat of arms: `N/A` → ``
+- **Marcello Semeraro**
+  - Coat of arms: `N/A` → ``
+- **Mauro Gambetti OFMConv**
+  - Coat of arms: `N/A` → ``
+- **Silvano Maria Tomasi CS**
+  - Coat of arms: `N/A` → ``
+- **Raniero Cantalamessa OFMCap**
+  - Coat of arms: `N/A` → ``
+- **Enrico Feroci**
+  - Coat of arms: `N/A` → ``
+- **Arthur Roche**
+  - Coat of arms: `N/A` → ``
+- **Lazarus You Heung-sik**
+  - Coat of arms: `N/A` → ``
+- **Fernando Vérgez Alzaga LC**
+  - Coat of arms: `N/A` → ``
+- **Gianfranco Ghirlanda SJ**
+  - Coat of arms: `N/A` → ``
+- **Fortunato Frezza**
+  - Coat of arms: `N/A` → ``
+- **Claudio Gugerotti**
+  - Coat of arms: `N/A` → ``
+- **Víctor Manuel Fernández**
+  - Coat of arms: `N/A` → ``
+- **Christophe Pierre**
+  - Coat of arms: `N/A` → ``
+- **Ángel Fernández Artime SDB**
+  - Coat of arms: `N/A` → ``
+- **Agostino Marchetto**
+  - Coat of arms: `N/A` → ``
+- **Angelo Acerbi**
+  - Coat of arms: `N/A` → ``
+- **Rolandas Makrickas**
+  - Coat of arms: `N/A` → ``
+- **Timothy Radcliffe OP**
+  - Coat of arms: `N/A` → ``
+- **Fabio Baggio CS**
+  - Coat of arms: `N/A` → ``
+- **George Koovakad**
+  - Coat of arms: `N/A` → ``
 ## Changes detected on 2026-12-23
 
 ### Modified Cardinals (2)
